@@ -2,7 +2,7 @@ import backgroundimg from "../assets/banner.jpg";
 const Navbar = () => {
   return (
     <>
-      <div className="px-30 py-5 bg-black text-white z-10">
+      <div className=" py-5 bg-black text-white z-10">
         <div
           className="absolute inset-0 bg-cover bg-center opacity-30"
           style={{ backgroundImage: `url(${backgroundimg})` }}

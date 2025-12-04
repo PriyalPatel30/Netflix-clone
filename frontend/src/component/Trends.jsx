@@ -42,13 +42,13 @@ function Trends() {
     },
   ];
   return (
-    <div className="py-10">
-      <div className="font-bold text-2xl ">Trending now</div>
-      <div className="flex gap-10 overflow-scroll hide-scrollbar mt-5">
+    <div className="py-30">
+      <div className="font-bold text-2xl">Trending now</div>
+      <div className="flex gap-10 overflow-y-hidden overflow-scroll hide-scrollbar">
         {movies.map((movie, index) => {
           return (
             <div key={index} className="pt-5 relative">
-              <img className="rounded-2xl min-w-[150px]" src={movie.url} alt="" />
+              <img className="rounded-2xl min-w-[190px] min-h-[280px] " src={movie.url} alt="" />
               <div className="text-9xl font-bold absolute bottom-0 left-[-25px] text-stroke-white">
                 {movie.id}
               </div>
@@ -59,5 +59,4 @@ function Trends() {
     </div>
   );
 }
-
 export default Trends;

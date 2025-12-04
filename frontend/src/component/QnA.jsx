@@ -45,7 +45,7 @@ function QnA() {
             {activeIndex === index ? "x" : "+"}
           </div>
         </div>
-        <div className={`bg-gray-800 overflow-hidden text-xl ${activeIndex === index ? "max-h-[500px]" : "max-h-0"} duration-500 px-5 mt-1`}>
+        <div className={`bg-neutral-800 overflow-hidden text-xl ${activeIndex === index ? "max-h-[500px]" : "max-h-0"} duration-500 px-5 mt-1`}>
           {item.answer}
         </div>
       </div>
